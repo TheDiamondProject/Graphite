@@ -26,6 +26,7 @@
 #include <string>
 #include <type_traits>
 #include <stdexcept>
+#include <cstdint>
 
 namespace graphite::data
 {

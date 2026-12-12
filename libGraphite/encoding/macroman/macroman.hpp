@@ -20,6 +20,7 @@
 
 #include <string>
 #include <vector>
+#include <cstdint>
 
 #if !defined(GRAPHITE_MACROMAN)
 #define GRAPHITE_MACROMAN
